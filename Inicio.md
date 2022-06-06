@@ -1,0 +1,1 @@
+Para comprender mejor el proyecto se brindan las siguientes secciones que detallan a profundidad el funcionamiento de todas las parte que lo componen.
