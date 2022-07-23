@@ -38,7 +38,7 @@ TODO: explicar cada campo y su función
 
 ### Registros de dirección base (BARs)
 Los BARs se utilizan para guardar direcciones de memoria u offsets a direcciones de puertos. Hay dos tipos: de espacio de memoria y de espacio de entrada/salida. Se pueden distinguir porque el bit más bajo es siempre 0 en los BARs de memoria y siempre 1 en los de entrada/salida.
-Modelar dispositivos PCI
+## Modelar dispositivos PCI
 Un dispositivo PCI en Simics contiene estos objetos:
 * `pci-bus`: modela el bus al cual se conectan los dispositivos PCI.
 * `memory-space`: modela 3 espacios de memoria, Memoria, E/S (I/O) y Configuración
