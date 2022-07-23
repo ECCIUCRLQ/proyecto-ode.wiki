@@ -11,6 +11,7 @@
   * [Más sobre Registers](https://github.com/ECCIUCRLQ/proyecto-ode/wiki)
   * [Más sobre Attributes](https://github.com/ECCIUCRLQ/proyecto-ode/wiki)
 * [Archivos BMP](https://github.com/ECCIUCRLQ/proyecto-ode/wiki/Bitmap)
+  * [Ejemplo](https://github.com/ECCIUCRLQ/proyecto-ode/wiki/Bitmap#ejemplo-de-una-imagen-con-formato-bmp)
 * [Dispositivo](https://github.com/ECCIUCRLQ/proyecto-ode/wiki/Dispositivo)
   * [PCI bus](https://github.com/ECCIUCRLQ/proyecto-ode/wiki)
   * [Estructura de un dispositivo PCI](https://github.com/ECCIUCRLQ/proyecto-ode/wiki)
