@@ -1,4 +1,4 @@
-# Simics
+
 ## Motivación
 ## Instalación
 ## Depuración
