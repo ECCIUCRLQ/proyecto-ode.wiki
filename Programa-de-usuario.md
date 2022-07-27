@@ -25,9 +25,7 @@ Estos son los 11 filtros que se pueden aplicar a una imagen:
   
 | ![alt text][normal] | ![alt text][vintage] |
 |:-------------------:|:--------------------:|
-  
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
+
   El filtro vintage le da una apariencia antigua a las fotos.
 </details>
 
@@ -37,120 +35,98 @@ Estos son los 11 filtros que se pueden aplicar a una imagen:
 | ![alt text][normal] | ![alt text][negativo] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
   Con este filtro los blancos son tratados como negros y los negros como blancos.
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Contraste</summary>
   
 | ![alt text][normal] | ![alt text][contraste] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
   Con este filtro los blancos y negros aumentan su saturación.
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Brillo</summary>
   
 | ![alt text][normal] | ![alt text][brillo] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro
+  Con este filtro aumenta el brillo de toda la imagen
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Saturacion</summary>
   
 | ![alt text][normal] | ![alt text][saturacion] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro 
+  Con este filtro los colores de la imagen se hacen más "vivos".
 </details>
 
 
 <details>
-  <summary>Negativo</summary>
+  <summary>HeatMap</summary>
   
 | ![alt text][normal] | ![alt text][heatmap] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro 
+  Este filtro simula una imagen de calor.
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Amaro</summary>
   
 | ![alt text][normal] | ![alt text][amaro] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro l
+  Este filtro aumenta los azules y amarillos de la imagen.
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>1977</summary>
   
 | ![alt text][normal] | ![alt text][1977] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro 
+  Con este filtro la imagen simula una ambinetación de los 70s.
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Rojizo</summary>
   
 | ![alt text][normal] | ![alt text][rojizo] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro \
+  Con este filtro las imágenes se vuelven más rojas.
 </details>
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Azulado</summary>
   
 | ![alt text][normal] | ![alt text][azulado] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro 
+  Con este filtro las imágenes se vuelven más azules.
 </details>
 
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Desaturado</summary>
   
 | ![alt text][normal] | ![alt text][desaturado] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro 
+  Este filtro vuelve más grises los colores de la imagen.
 </details>
 
 
 <details>
-  <summary>Negativo</summary>
+  <summary>Popart</summary>
   
 | ![alt text][normal] | ![alt text][popart] |
 |:-------------------:|:---------------------:|
   
-> Las anteriores imágenes no representan el aspecto final del resultado de los filtros que va a aplicar el dispositivo.
-  
-  Con este filtro los blancos y negros aumentan su saturación.
+  Este filtro trata de emular un diseño basado en el movimiento de arte conocido como Pop Art.
 </details>
