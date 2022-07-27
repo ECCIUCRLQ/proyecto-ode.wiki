@@ -1,10 +1,16 @@
 Para una vez instalado el programa de usuario antes de ejecutarlo hay que especificar la imagen que se va a utilizar que debería ser de tipo '.bmp' y de '24' bits. Una vez ejecutado, despliega un menú con un total de 11 filtros por utilizar.
 # Curvas RGB
+
+Para hacer los filtros se utilizó una implementación simple de edición de curvas RGB.
+
+
+![Ejemplo de curvas RGB](https://user-images.githubusercontent.com/64050928/181373860-8af2a326-e68e-4a50-ad49-2019c15dea71.png)
+
+
+Lo que se hace para modificar la imagen es alterar los valores extremos (negros o blancos) y los medios, según como se modifiquen las curvas se pueden hacer distintas combinaciones para poder generar una gran cantidad de filtros.
+
 # Filtros
 Estos son los 11 filtros que se pueden aplicar a una imagen:  
-
-
-
 
 [normal]: https://github.com/ECCIUCRLQ/proyecto-ode/blob/main/src/User%20Program/ejemplos/AA%20ORIGINAL.bmp "Imagen de referencia normal"
 [vintage]: https://github.com/ECCIUCRLQ/proyecto-ode/blob/main/src/User%20Program/ejemplos/VINTAGE.bmp "Imagen de referencia con filtro vintage"
