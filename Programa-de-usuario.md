@@ -1,0 +1,3 @@
+# Funcionamiento
+# Curvas RGB
+# Implementación
