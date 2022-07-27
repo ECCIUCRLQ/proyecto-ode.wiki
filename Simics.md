@@ -1,8 +1,11 @@
-
+Para este trabajo se utiliza un entorno de simulación llamado Simics que permite simular tanto el dispositivo PCI como la computadora donde se va a conectar.
 ## Motivación
+Una de las ventajas de usar Simics es que puede hacer magia. No literalmente, pero tiene un tipo de instrucción que permite pausar todo el sistema. Puede pausar el kernel, el dispositivo PCI, toda la simulación, lo que ayuda a poder inspeccionar de una mejor manera cualquier error que se encuentre en el proyecto que se esté trabajando.  
+Además de esto, el poder simular todo el tipo permite poder aprende como funciona todos los sistemas de una computadora, algo que normalmente es muy complicado de hacer.  
 ## Instalación
+Para poder usar Simics es necesario pasar por el proceso de instalación que se encuentra en este [link](https://www.intel.com/content/www/us/en/developer/articles/guide/simics-simulator-installation.html)
 ## Depuración
-Una de las ventajas que tiene Simics es la posibilidad de depurar todo el sistema operativo de un dispositivo, para así poder verificar su correcto funcionamiento. Para poder utilizarlo se puede seguir el siguiente procedimiento:   
+Una de las ventajas que tiene Simics es la posibilidad de depurar todo el sistema operativo de un dispositivo, para así poder verificar su correcto funcionamiento. Para poder usarlo se puede seguir el siguiente procedimiento:   
 Iniciar Simics es muy sencillo, solo es necesario ejecutar el programa, preferiblemente con un target especificado, en este caso será el target clear-linux.
 
 ![Terminal iniciando Simics con el target clear linux](https://user-images.githubusercontent.com/64050928/180616051-85506218-40ff-47ea-94d1-50cb3051c040.png)
